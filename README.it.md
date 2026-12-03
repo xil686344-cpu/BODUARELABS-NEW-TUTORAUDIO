@@ -4,6 +4,8 @@
 
 ![TutorAudio: ascolta, ripeti, prendi il punteggio](docs/screenshot-tutoraudio-it.png)
 
+![Demo TutorAudio: scegli il mazzo, ascolta, ripeti, stelle — passo passo](docs/demo-tutoraudio-it.gif)
+
 Web app, il tuo **tutore linguistico audio locale**: mazzi pronti in italiano, inglese, spagnolo, francese, tedesco, cinese, giapponese, coreano e russo — ascolta col TTS, ripeti nel microfono, prendi il punteggio %, guadagna stelle, mostra le frasi a schermo grande in viaggio. Aggiungi le tue frasi in qualsiasi lingua. Tutti i dati restano sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
