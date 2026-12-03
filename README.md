@@ -4,6 +4,8 @@
 
 ![TutorAudio: listen, repeat, get your score](docs/screenshot-tutoraudio-en.png)
 
+![TutorAudio demo: pick a deck, listen, repeat, stars — step by step](docs/demo-tutoraudio-en.gif)
+
 Web app, your **local audio language tutor**: ready decks in Italian, English, Spanish, French, German, Chinese, Japanese, Korean and Russian — listen with TTS, repeat into the mic, get your % score, earn stars, show phrases big-screen while travelling. Add your own phrases in any language. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
