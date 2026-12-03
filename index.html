@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>★ TutorAudio — tutore linguistico audio</title>
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TutorAudio">
+<style>
+:root{--acc:#0E7490;--bg:#EDEFF2;--card:#fff;--tx:#222}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,sans-serif}
+header{background:var(--acc);color:#fff;padding:12px 16px;display:flex;gap:10px;align-items:center;position:sticky;top:0;z-index:5}
+header b{font-size:19px}header span{opacity:.85;font-size:13px}header select{margin-left:auto;padding:5px;border-radius:6px;border:0}
+nav{display:flex;gap:8px;padding:10px 12px;position:sticky;top:53px;background:var(--bg);z-index:4}
+nav button{flex:1;padding:10px;border:2px solid var(--acc);background:#fff;color:var(--acc);border-radius:8px;font-weight:600}
+nav button.on{background:var(--acc);color:#fff}
+main{padding:2px 12px 40px;max-width:900px;margin:0 auto}
+.card{background:var(--card);border-radius:10px;padding:14px;margin:10px 0;box-shadow:0 1px 3px #0001}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}
+input,textarea,select{padding:8px;border:1px solid #B9BEC6;border-radius:6px;font:inherit}
+input[type=text]{flex:1;min-width:140px}textarea{width:100%;min-height:80px}
+button.go{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:10px 16px;font-weight:600}
+button.ghost{background:#fff;color:var(--acc);border:2px solid var(--acc);border-radius:8px;padding:8px 12px;font-weight:600}
+.ep{border-bottom:1px solid #eee;padding:10px 4px;cursor:pointer}.ep:last-child{border:0}
+.ep b{color:var(--acc)}.mut{color:#666;font-size:13px}.chip{display:inline-block;background:#CFFAFE;border-radius:20px;padding:2px 10px;margin:2px;font-size:13px}
+.big{font-size:26px;font-weight:700;margin:8px 0}.score{font-size:40px;font-weight:800;color:var(--acc)}
+.stars{color:#D97706;font-size:18px}
+h3{margin:6px 0}
+@media(max-width:600px){header b{font-size:16px}.big{font-size:22px}}
+</style>
+</head>
+<body>
+<header><b>★ TutorAudio</b><span id="sub"></span>
+<select id="lang"><option value="it">IT</option><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="de">DE</option></select></header>
+<nav>
+<button data-v="list" class="on" id="b-list"></button>
+<button data-v="new" id="b-new"></button>
+<button data-v="dash" id="b-dash"></button>
+<button data-v="search" id="b-search"></button>
+</nav>
+<main>
+<section id="v-list"></section>
+<section id="v-new" hidden></section>
+<section id="v-dash" hidden></section>
+<section id="v-search" hidden></section>
+</main>
+<script src="core/base.js"></script>
+<script src="core/speech.js"></script>
+<script src="core/phrase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
