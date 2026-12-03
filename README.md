@@ -4,11 +4,11 @@
 
 ![TutorAudio: listen, repeat, get your score](docs/screenshot-tutoraudio-en.png)
 
-Web app, your **local audio language tutor**: ready decks in English, Spanish, French and German — listen with TTS, repeat into the mic, get your % score, earn stars, show phrases big-screen while travelling. Add your own phrases in any language. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
+Web app, your **local audio language tutor**: ready decks in Italian, English, Spanish, French, German, Chinese, Japanese, Korean and Russian — listen with TTS, repeat into the mic, get your % score, earn stars, show phrases big-screen while travelling. Add your own phrases in any language. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
 
-- 🗣️ 36 ready phrases (greetings, restaurant, travel) + your own custom phrases
+- 🗣️ 81 ready phrases (greetings, restaurant, travel) + your own custom phrases
 - 🔊 TTS listening + mic repeat with % token-overlap score, 0–3 stars each
 - ⛶ Big-screen mode for showing phrases to people, CSV archive, search
 - 🌐 5 UI languages, zero dependencies, installable, 100% offline
