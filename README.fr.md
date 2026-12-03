@@ -4,6 +4,8 @@
 
 ![TutorAudio : écoute, répète, gagne ton score](docs/screenshot-tutoraudio-fr.png)
 
+![Démo TutorAudio : choisis le pack, écoute, répète, étoiles — pas à pas](docs/demo-tutoraudio-fr.gif)
+
 Web app, votre **tuteur de langues audio local** : packs prêts en italien, anglais, espagnol, français, allemand, chinois, japonais, coréen et russe — écoutez en TTS, répétez au micro, gagnez votre score %, décrochez des étoiles, affichez les phrases en grand écran en voyage. Ajoutez vos phrases dans toute langue. Toutes les données restent sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
