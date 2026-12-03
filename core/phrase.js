@@ -1,0 +1,10 @@
+/* ★ BoduareLabs Core/phrase — frasario, MT custom, maxi-schermo. MIT 2026. */
+(function(){
+BL.LANGS = [{c:'it',n:'Italiano',v:'it-IT'},{c:'en',n:'English',v:'en-US'},{c:'es',n:'Español',v:'es-ES'},{c:'fr',n:'Français',v:'fr-FR'},{c:'de',n:'Deutsch',v:'de-DE'},{c:'pt',n:'Português',v:'pt-PT'}];
+BL.mtCfg = () => { try{ return JSON.parse(localStorage.getItem('bl-mt') || '{}'); }catch(e){ return {}; } };
+BL.mtSave = cfg => { try{ localStorage.setItem('bl-mt', JSON.stringify(cfg)); }catch(e){} };
+BL.mtTranslate = (text, from, to) => { const cfg = BL.mtCfg(); if(!cfg.base_url) return Promise.reject(new Error('no-mt'));
+  const body = {model: cfg.model || 'gpt-4o-mini', messages:[{role:'user', content:'Translate from '+from+' to '+to+'. Reply with ONLY the translation, no quotes: '+text}]};
+  return fetch(String(cfg.base_url).replace(/\/$/,'') + '/chat/completions', {method:'POST', headers:{'Content-Type':'application/json','Authorization':'Bearer '+(cfg.key||'')}, body:JSON.stringify(body)}).then(r=>{ if(!r.ok) throw new Error('mt-'+r.status); return r.json(); }).then(j=>{ const c=((j.choices||[])[0]||{}).message||{}; return (c.content||'').trim(); }); };
+BL.bigShow = (text, sub) => { let d = document.getElementById('bl-big'); if(!d){ d=document.createElement('div'); d.id='bl-big'; d.style.cssText='position:fixed;inset:0;background:#0B6E6D;color:#fff;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;cursor:pointer'; d.onclick=()=>d.remove(); document.body.appendChild(d); } d.innerHTML=''; const h=document.createElement('div'); h.style.cssText='font-size:8vw;font-weight:700;text-align:center;line-height:1.2'; h.textContent=text; d.appendChild(h); if(sub){ const s=document.createElement('div'); s.style.cssText='margin-top:16px;font-size:4vw;opacity:.85;text-align:center'; s.textContent=sub; d.appendChild(s); } d.style.display='flex'; };
+})();
