@@ -4,6 +4,8 @@
 
 ![TutorAudio: escucha, repite, consigue puntos](docs/screenshot-tutoraudio-es.png)
 
+![Demo TutorAudio: elige el mazo, escucha, repite, estrellas — paso a paso](docs/demo-tutoraudio-es.gif)
+
 Web app, tu **tutor de idiomas por audio local**: mazos listos en italiano, inglés, español, francés, alemán, chino, japonés, coreano y ruso — escucha con TTS, repite al micrófono, consigue puntos %, gana estrellas, muestra frases en pantalla grande viajando. Añade tus frases en cualquier idioma. Todos los datos quedan en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
