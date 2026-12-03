@@ -4,11 +4,11 @@
 
 ![TutorAudio: anhören, nachsprechen, Punkte holen](docs/screenshot-tutoraudio-de.png)
 
-Web-App, dein **lokaler Audio-Sprachtutor**: fertige Stapel in Englisch, Spanisch, Französisch und Deutsch — per TTS anhören, ins Mikro nachsprechen, %-Punkte holen, Sterne verdienen, Sätze unterwegs im Großbildschirm zeigen. Füge eigene Sätze in jeder Sprache hinzu. Alle Daten bleiben auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
+Web-App, dein **lokaler Audio-Sprachtutor**: fertige Stapel in Italienisch, Englisch, Spanisch, Französisch, Deutsch, Chinesisch, Japanisch, Koreanisch und Russisch — per TTS anhören, ins Mikro nachsprechen, %-Punkte holen, Sterne verdienen, Sätze unterwegs im Großbildschirm zeigen. Füge eigene Sätze in jeder Sprache hinzu. Alle Daten bleiben auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
 
-- 🗣️ 36 fertige Sätze (Grüße, Restaurant, Reise) + eigene Sätze
+- 🗣️ 81 fertige Sätze (Grüße, Restaurant, Reise) + eigene Sätze
 - 🔊 TTS-Anhören + Nachsprechen mit %-Trefferquote, 0–3 Sterne
 - ⛶ Großbildschirm zum Vorzeigen, CSV-Archiv, Suche
 - 🌐 5 UI-Sprachen, keine Abhängigkeiten, installierbar, 100 % offline
