@@ -1,6 +1,6 @@
 /* ★ BoduareLabs Core/phrase — frasario, MT custom, maxi-schermo. MIT 2026. */
 (function(){
-BL.LANGS = [{c:'it',n:'Italiano',v:'it-IT'},{c:'en',n:'English',v:'en-US'},{c:'es',n:'Español',v:'es-ES'},{c:'fr',n:'Français',v:'fr-FR'},{c:'de',n:'Deutsch',v:'de-DE'},{c:'pt',n:'Português',v:'pt-PT'}];
+BL.LANGS = [{c:'it',n:'Italiano',v:'it-IT'},{c:'en',n:'English',v:'en-US'},{c:'es',n:'Español',v:'es-ES'},{c:'fr',n:'Français',v:'fr-FR'},{c:'de',n:'Deutsch',v:'de-DE'},{c:'pt',n:'Português',v:'pt-PT'},{c:'zh',n:'中文',v:'zh-CN'},{c:'ja',n:'日本語',v:'ja-JP'},{c:'ko',n:'한국어',v:'ko-KR'},{c:'ru',n:'Русский',v:'ru-RU'}];
 BL.mtCfg = () => { try{ return JSON.parse(localStorage.getItem('bl-mt') || '{}'); }catch(e){ return {}; } };
 BL.mtSave = cfg => { try{ localStorage.setItem('bl-mt', JSON.stringify(cfg)); }catch(e){} };
 BL.mtTranslate = (text, from, to) => { const cfg = BL.mtCfg(); if(!cfg.base_url) return Promise.reject(new Error('no-mt'));
